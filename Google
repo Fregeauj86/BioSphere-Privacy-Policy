@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — BioSphere Explorer</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; color: #1a1a1a; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">BioSphere Explorer · Last updated: July 31, 2026</p>
+
+  <p>
+    BioSphere Explorer (“the App”) is an educational science adventure game.
+    This policy explains what information the App handles.
+  </p>
+
+  <h2>Information we collect</h2>
+  <p>
+    The App does <strong>not</strong> require an account and does <strong>not</strong>
+    intentionally collect personal information such as name, email, or location.
+  </p>
+  <p>
+    Game progress and preference settings (for example audio volume, graphics quality,
+    and save data) are stored locally on your device using the WebView / browser
+    storage available to the App.
+  </p>
+
+  <h2>Internet access</h2>
+  <p>
+    The packaged Google Play build is designed to run offline and does not require
+    network access for core gameplay. If a future update adds optional online features
+    (for example cloud saves or analytics), this policy will be updated before those
+    features ship.
+  </p>
+
+  <h2>Children’s privacy</h2>
+  <p>
+    The App is intended as an educational experience suitable for a general audience
+    with a recommended Play Store age rating of <strong>PEGI 12 / ESRB Teen (13+)</strong>
+    due to mild fantasy combat. We do not knowingly collect personal information from children.
+  </p>
+
+  <h2>Third parties</h2>
+  <p>
+    The App does not embed advertising SDKs or sell user data. Distribution through
+    Google Play may involve Google’s own Play services and policies, which are governed
+    by Google’s privacy terms.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For privacy questions about BioSphere Explorer, contact the publisher listed on the
+    Google Play store listing for this App. Replace this sentence with your support email
+    before publishing.
+  </p>
+
+  <h2>Changes</h2>
+  <p>
+    We may update this policy when the App’s data practices change. The “Last updated”
+    date at the top will be revised accordingly.
+  </p>
+</body>
+</html>
